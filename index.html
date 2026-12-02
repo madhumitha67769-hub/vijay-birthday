@@ -7,21 +7,22 @@
     <title>Happy Birthday Nanna ❤️</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Welcome screen -->
+    <!-- Welcome Screen -->
     <div id="welcome-screen">
-        <h1>HAPPY BIRTHDAY NANNA ❤️</h1>
-        <p>A little world made only for you...</p>
-        <button id="enter-button">Enter Our Little World ❤️</button>
+        <div class="welcome-content">
+            <h1>HAPPY BIRTHDAY NANNA ❤️</h1>
+            <p>A little world made only for you...</p>
+            <button id="enter-button">Enter Our Little World ❤️</button>
+        </div>
     </div>
 
-    <!-- Music player -->
+    <!-- Background Song -->
     <div class="floating-music">
         <p>🎵 Our Special Song</p>
         <iframe
-            src="https://www.youtube.com/embed/2KV0XnqHklk"
+            src="https://www.youtube.com/embed/2KV0XnqHklk?rel=0"
             title="Maaris Anandi"
             allow="autoplay; encrypted-media"
             allowfullscreen>
@@ -30,54 +31,39 @@
 
     <!-- Navigation -->
     <nav>
-        <div class="logo">❤️ Our Little World</div>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#photos">Our Photos</a></li>
-            <li><a href="#letter">Love Letter</a></li>
-            <li><a href="#memories">Memories</a></li>
-            <li><a href="#surprise">Surprise</a></li>
-        </ul>
+        <a href="#home">Home</a>
+        <a href="#photos">Our Photos</a>
+        <a href="#letter">Love Letter</a>
+        <a href="#memories">Memories</a>
+        <a href="#surprise">Surprise</a>
     </nav>
 
     <!-- Home -->
-    <section class="hero" id="home">
+    <section id="home" class="hero">
         <h1>HAPPY BIRTHDAY NANNA ❤️</h1>
-        <p>My favourite person, my happiness and my forever.</p>
-        <a href="#letter" class="btn">Read My Letter ❤️</a>
+        <h2>My Favourite Person, My Forever Happiness</h2>
+        <p>Today is all about you, my Bangaram! ❤️</p>
+        <a href="#photos" class="main-button">Explore Our Little World</a>
     </section>
 
     <!-- Photos -->
     <section id="photos">
-        <h2>OUR LITTLE WORLD ❤️</h2>
+        <h1>OUR LITTLE WORLD ❤️</h1>
         <p>Every picture has a story. Every moment with you is special.</p>
 
-        <div class="photo-gallery">
-            <div class="photo-card">
-                <img src="assets/photo1.jpeg" alt="Our memory 1">
-            </div>
-
-            <div class="photo-card">
-                <img src="assets/photo2.jpeg" alt="Our memory 2">
-            </div>
-
-            <div class="photo-card">
-                <img src="assets/photo3.jpeg" alt="Our memory 3">
-            </div>
-
-            <div class="photo-card">
-                <img src="assets/photo4.jpeg" alt="Our memory 4">
-            </div>
+        <div class="photo-grid">
+            <img src="photo1.jpeg" alt="Our memory 1">
+            <img src="photo2.jpeg" alt="Our memory 2">
+            <img src="photo3.jpeg" alt="Our memory 3">
+            <img src="photo4.jpeg" alt="Our memory 4">
         </div>
     </section>
 
     <!-- Love Letter -->
     <section id="letter">
-        <h2>A LETTER FROM MY HEART 💌</h2>
+        <h1>A LETTER FOR YOU ❤️</h1>
 
         <div class="letter-box">
-            <h3>My dearest Nanna ❤️</h3>
-
             <p>Happy Birthday, Nanna! ❤️</p>
 
             <p>
@@ -104,61 +90,52 @@
                 of the day, Bijilu! ❤️
             </p>
 
-            <h3>Forever yours ❤️</h3>
+            <h2>Forever yours ❤️</h2>
         </div>
     </section>
 
     <!-- Memories -->
     <section id="memories">
-        <h2>OUR BEAUTIFUL MEMORIES ✨</h2>
+        <h1>OUR BEAUTIFUL MEMORIES ❤️</h1>
+        <p>Click each memory to open a little message.</p>
 
-        <div class="memory-container">
+        <div class="memory-grid">
 
-            <div class="memory-card clickable-card"
-                 onclick="toggleMemory('beginning-message')">
-
-                <h3>Our Beginning ❤️</h3>
-                <p>Click to open our first memory</p>
-
-                <div id="beginning-message" class="hidden-message">
+            <div class="memory-card" onclick="toggleMemory('beginning')">
+                <h2>Our Beginning ❤️</h2>
+                <p>Click to open</p>
+                <div class="memory-message" id="beginning">
                     <h3>August 31 ❤️</h3>
                     <p>
-                        The day our beautiful story began.
-                        A date I will always keep close to my heart.
-                        My favourite beginning, with my favourite person. ❤️
+                        The beginning of our beautiful story.
+                        One date, so many memories, and a special
+                        person who became my whole world.
                     </p>
                 </div>
             </div>
 
-            <div class="memory-card clickable-card"
-                 onclick="toggleMemory('favourite-message')">
-
-                <h3>Favourite Moments 🥰</h3>
-                <p>Click to see our favourite moments</p>
-
-                <div id="favourite-message" class="hidden-message">
+            <div class="memory-card" onclick="toggleMemory('moments')">
+                <h2>Favourite Moments 💕</h2>
+                <p>Click to open</p>
+                <div class="memory-message" id="moments">
                     <h3>Our Little Memories ❤️</h3>
                     <p>
-                        Every laugh, every call, every silly fight
-                        and every little moment with you is special.
-                        I wish to make a million more memories with you.
+                        Every laugh, every call, every little fight
+                        and every moment with you is special to me.
+                        I want a million more memories with you.
                     </p>
                 </div>
             </div>
 
-            <div class="memory-card clickable-card"
-                 onclick="toggleMemory('forever-message')">
-
-                <h3>Forever Together 💍</h3>
-                <p>Click to read my promise</p>
-
-                <div id="forever-message" class="hidden-message">
+            <div class="memory-card" onclick="toggleMemory('forever')">
+                <h2>Forever Together 💍</h2>
+                <p>Click to open</p>
+                <div class="memory-message" id="forever">
                     <h3>My Forever Promise ❤️</h3>
                     <p>
-                        No matter how hard life gets, I will hold
-                        your hand. Through every fight, every smile
-                        and every situation, I choose you.
-                        Forever yours, Nanna. ❤️
+                        Whatever life brings, I want to face it
+                        with you. I choose you today, tomorrow
+                        and always.
                     </p>
                 </div>
             </div>
@@ -168,42 +145,41 @@
 
     <!-- Birthday Cake -->
     <section id="cake">
-        <h2>A LITTLE CAKE FOR YOU 🎂</h2>
+        <h1>A CAKE JUST FOR YOU 🎂</h1>
+        <p>Make a wish, Nanna!</p>
 
-        <div id="cake-emoji">🎂</div>
+        <div class="cake">🎂</div>
 
-        <button class="btn" onclick="blowCandles()">
-            Make a Wish ❤️
-        </button>
+        <button onclick="blowCandles()">Blow the Candles ❤️</button>
 
-        <p id="wish-message"></p>
+        <h2 id="wish-message"></h2>
     </section>
 
     <!-- Surprise -->
     <section id="surprise">
-        <h2>ONE LAST SURPRISE FOR YOU ❤️</h2>
+        <h1>ONE LAST SURPRISE ❤️</h1>
+        <p>There is something I want you to know...</p>
 
-        <button class="btn" onclick="showSurprise()">
-            Open Your Surprise 💝
-        </button>
+        <button onclick="showSurprise()">Open Your Surprise ❤️</button>
 
         <div id="secret-message">
-            <h2>I LOVE YOU NANNA ❤️</h2>
+            <h2>Happy Birthday, Nanna! ❤️</h2>
             <p>
-                You are my today, my tomorrow and my forever.
-                No matter what life brings, I choose you every day.
-                Always yours, my Bangaram! ❤️
+                You are my favourite person, my happiness
+                and my forever.
             </p>
+            <p>
+                No matter what happens, I will always be with you.
+                I love you so much, Nanna! ❤️
+            </p>
+            <h2>LOVE YOU FOREVER! 💋</h2>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
-        <p>Made with endless love, only for you, Nanna ❤️</p>
-        <p>Forever and always 💋</p>
+        Made with endless love, only for you, Nanna ❤️
     </footer>
 
     <script src="script.js"></script>
-
 </body>
 </html>
