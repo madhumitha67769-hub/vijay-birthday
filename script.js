@@ -23,11 +23,11 @@ function toggleMusic() {
         song.play().then(() => {
             button.textContent = "⏸ Pause Music";
         }).catch(() => {
-            alert("Please check that birthday-song.mp3 is uploaded correctly ❤️");
+            alert("Please try playing the song again! ❤️");
         });
     } else {
         song.pause();
-        button.textContent = "🎵 Play Our Song";
+        button.textContent = "🎵 Play Music";
     }
 }
 
