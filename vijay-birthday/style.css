@@ -1,0 +1,361 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+
+.navbar {
+    width: 100%;
+    padding: 22px;
+    background: #100d0e;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #4b101c;
+}
+
+.navbar a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ed5269;
+}
+
+/* Home */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 130px 20px 70px;
+    background:
+        radial-gradient(circle, #50101c 0%, #190b0e 45%, #090909 85%);
+}
+
+.small-heading {
+    color: #c58a91;
+    letter-spacing: 5px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 9vw, 105px);
+    margin: 25px 0;
+    line-height: 1.2;
+    text-shadow: 0 0 25px #9d1d35;
+}
+
+.hero h1 span {
+    display: block;
+    color: #e64a62;
+    font-style: italic;
+}
+
+.hero-message {
+    font-size: 20px;
+    color: #d5c1c1;
+    max-width: 650px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.heart-icon {
+    color: #e64a62;
+    font-size: 45px;
+    margin-top: 30px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+/* Buttons */
+
+.main-button {
+    display: inline-block;
+    padding: 16px 32px;
+    border: 1px solid #bd394f;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #8d152b, #390b15);
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: Georgia, serif;
+}
+
+.main-button:hover {
+    background: #c72d48;
+    box-shadow: 0 0 25px #c72d48;
+    transform: translateY(-3px);
+}
+
+/* All Sections */
+
+section:not(.hero) {
+    padding: 110px 8%;
+    text-align: center;
+    min-height: 65vh;
+}
+
+section h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    color: #e65a6c;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #c7b6b6;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+/* Photos */
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.photo-card {
+    background: #171112;
+    padding: 15px;
+    border: 1px solid #57202b;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.photo-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #9b233844;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.photo-card p {
+    padding: 15px;
+    color: #e8b7be;
+    font-size: 18px;
+}
+
+/* Love Letter */
+
+.letter-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px;
+    background: linear-gradient(145deg, #211416, #100d0e);
+    border: 1px solid #672433;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #65132333;
+    text-align: left;
+}
+
+.letter-box h3 {
+    color: #e96b7b;
+    margin-bottom: 25px;
+}
+
+.letter-box p {
+    color: #e0cccc;
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.signature {
+    color: #e96b7b !important;
+    font-style: italic;
+}
+
+/* Memories */
+
+.memory-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.memory-card {
+    background: #1a1114;
+    border: 1px solid #662432;
+    padding: 35px 20px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.memory-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #a22b4144;
+}
+
+.memory-card span {
+    font-size: 40px;
+}
+
+.memory-card h3 {
+    color: #e96b7b;
+    margin: 20px 0;
+}
+
+.memory-card p {
+    color: #d0bfc0;
+    line-height: 1.7;
+}
+
+/* Cake */
+
+.cake-container {
+    padding: 40px;
+    background: #1a1114;
+    border: 1px solid #662432;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.cake {
+    font-size: 120px;
+    margin: 25px;
+}
+
+#wish-message {
+    color: #e96b7b;
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+/* Secret Surprise */
+
+.secret-message {
+    display: none;
+    max-width: 750px;
+    margin: 45px auto 0;
+    padding: 40px;
+    background: #211316;
+    border: 1px solid #a42b43;
+    border-radius: 20px;
+    animation: appear 1s ease;
+}
+
+.secret-message h3,
+.secret-message h2 {
+    color: #ed7181;
+    margin-bottom: 20px;
+}
+
+.secret-message p {
+    color: #e4cccc;
+    font-size: 20px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer */
+
+footer {
+    background: #100d0e;
+    border-top: 1px solid #57202b;
+    padding: 40px;
+    text-align: center;
+    color: #d18a95;
+    line-height: 2;
+    letter-spacing: 2px;
+}
+
+/* Music Button */
+
+#music-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 1px solid #c7445b;
+    background: #741528;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        gap: 12px;
+        padding: 16px 5px;
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        font-size: 10px;
+    }
+
+    .photo-gallery,
+    .memory-container {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 280px;
+    }
+
+    .letter-box {
+        padding: 25px;
+    }
+
+    section:not(.hero) {
+        padding: 90px 18px;
+    }
+}

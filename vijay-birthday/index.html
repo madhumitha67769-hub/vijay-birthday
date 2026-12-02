@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nanna ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Welcome screen -->
+    <div id="welcome-screen">
+        <h1>HAPPY BIRTHDAY NANNA ❤️</h1>
+        <p>A little world made only for you...</p>
+        <button id="enter-button">Enter Our Little World ❤️</button>
+    </div>
+
+    <!-- Music player -->
+    <div class="floating-music">
+        <p>🎵 Our Special Song</p>
+        <iframe
+            src="https://www.youtube.com/embed/2KV0XnqHklk"
+            title="Maaris Anandi"
+            allow="autoplay; encrypted-media"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">❤️ Our Little World</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#photos">Our Photos</a></li>
+            <li><a href="#letter">Love Letter</a></li>
+            <li><a href="#memories">Memories</a></li>
+            <li><a href="#surprise">Surprise</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <h1>HAPPY BIRTHDAY NANNA ❤️</h1>
+        <p>My favourite person, my happiness and my forever.</p>
+        <a href="#letter" class="btn">Read My Letter ❤️</a>
+    </section>
+
+    <!-- Photos -->
+    <section id="photos">
+        <h2>OUR LITTLE WORLD ❤️</h2>
+        <p>Every picture has a story. Every moment with you is special.</p>
+
+        <div class="photo-gallery">
+            <div class="photo-card">
+                <img src="assets/photo1.jpeg" alt="Our memory 1">
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photo2.jpeg" alt="Our memory 2">
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photo3.jpeg" alt="Our memory 3">
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photo4.jpeg" alt="Our memory 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter -->
+    <section id="letter">
+        <h2>A LETTER FROM MY HEART 💌</h2>
+
+        <div class="letter-box">
+            <h3>My dearest Nanna ❤️</h3>
+
+            <p>Happy Birthday, Nanna! ❤️</p>
+
+            <p>
+                My world, always be happy. No matter what happens,
+                I will always be with you. No matter how hard the
+                situation gets, we will live happily together.
+            </p>
+
+            <p>
+                Along with our small-small fights every day,
+                never think that I will leave you. I will always
+                be with you to irritate you! 😂❤️
+            </p>
+
+            <p>
+                My Bangaram, naa buji konda, naa chika bonda!
+                Always love you, naa bangarame.
+            </p>
+
+            <p>Chavu daaka nethone vunta. ❤️</p>
+
+            <p>
+                Once again, many many many more happy returns
+                of the day, Bijilu! ❤️
+            </p>
+
+            <h3>Forever yours ❤️</h3>
+        </div>
+    </section>
+
+    <!-- Memories -->
+    <section id="memories">
+        <h2>OUR BEAUTIFUL MEMORIES ✨</h2>
+
+        <div class="memory-container">
+
+            <div class="memory-card clickable-card"
+                 onclick="toggleMemory('beginning-message')">
+
+                <h3>Our Beginning ❤️</h3>
+                <p>Click to open our first memory</p>
+
+                <div id="beginning-message" class="hidden-message">
+                    <h3>August 31 ❤️</h3>
+                    <p>
+                        The day our beautiful story began.
+                        A date I will always keep close to my heart.
+                        My favourite beginning, with my favourite person. ❤️
+                    </p>
+                </div>
+            </div>
+
+            <div class="memory-card clickable-card"
+                 onclick="toggleMemory('favourite-message')">
+
+                <h3>Favourite Moments 🥰</h3>
+                <p>Click to see our favourite moments</p>
+
+                <div id="favourite-message" class="hidden-message">
+                    <h3>Our Little Memories ❤️</h3>
+                    <p>
+                        Every laugh, every call, every silly fight
+                        and every little moment with you is special.
+                        I wish to make a million more memories with you.
+                    </p>
+                </div>
+            </div>
+
+            <div class="memory-card clickable-card"
+                 onclick="toggleMemory('forever-message')">
+
+                <h3>Forever Together 💍</h3>
+                <p>Click to read my promise</p>
+
+                <div id="forever-message" class="hidden-message">
+                    <h3>My Forever Promise ❤️</h3>
+                    <p>
+                        No matter how hard life gets, I will hold
+                        your hand. Through every fight, every smile
+                        and every situation, I choose you.
+                        Forever yours, Nanna. ❤️
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Birthday Cake -->
+    <section id="cake">
+        <h2>A LITTLE CAKE FOR YOU 🎂</h2>
+
+        <div id="cake-emoji">🎂</div>
+
+        <button class="btn" onclick="blowCandles()">
+            Make a Wish ❤️
+        </button>
+
+        <p id="wish-message"></p>
+    </section>
+
+    <!-- Surprise -->
+    <section id="surprise">
+        <h2>ONE LAST SURPRISE FOR YOU ❤️</h2>
+
+        <button class="btn" onclick="showSurprise()">
+            Open Your Surprise 💝
+        </button>
+
+        <div id="secret-message">
+            <h2>I LOVE YOU NANNA ❤️</h2>
+            <p>
+                You are my today, my tomorrow and my forever.
+                No matter what life brings, I choose you every day.
+                Always yours, my Bangaram! ❤️
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with endless love, only for you, Nanna ❤️</p>
+        <p>Forever and always 💋</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
