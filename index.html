@@ -9,23 +9,24 @@
 </head>
 <body>
 
-    <!-- Welcome Screen -->
     <div id="welcome-screen">
         <div class="welcome-content">
-            <h1>HAPPY BIRTHDAY NANNA ❤️</h1>
+            <div class="heart">❤️</div>
+            <h1>HAPPY BIRTHDAY NANNA</h1>
             <p>A little world made only for you...</p>
             <button id="enter-button">Enter Our Little World ❤️</button>
         </div>
     </div>
 
-    <!-- Music Button -->
     <div class="floating-music">
-        <button id="music-button" onclick="toggleMusic()">
-            🎵 Play Our Song
-        </button>
+        <button id="music-button" onclick="toggleMusic()">🎵 Play Our Song</button>
     </div>
 
-    <!-- Navigation -->
+    <header>
+        <h1>HAPPY BIRTHDAY NANNA ❤️</h1>
+        <p>My favourite person. My forever.</p>
+    </header>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#photos">Our Photos</a>
@@ -35,146 +36,114 @@
         <a href="#surprise">Surprise</a>
     </nav>
 
-    <!-- Home -->
     <section id="home" class="hero">
-        <h1>HAPPY BIRTHDAY NANNA ❤️</h1>
-        <h2>My Favourite Person, My Forever Happiness</h2>
-        <p>Today is all about you, my Bangaram! ❤️</p>
+        <div class="hero-heart">❤️</div>
+        <h2>To My Nanna, My World</h2>
+        <p>Every moment with you is a memory I want to keep forever.</p>
+        <p class="special">You are my today, tomorrow and always. ❤️</p>
         <a href="#photos" class="main-button">Explore Our Little World</a>
     </section>
 
-    <!-- Photos -->
     <section id="photos">
-        <h1>OUR LITTLE WORLD ❤️</h1>
-        <p>Every picture has a story. Every moment with you is special.</p>
+        <h2>OUR LITTLE WORLD ❤️</h2>
+        <p class="subtitle">Every picture has a story. Every moment with you is special.</p>
 
         <div class="photo-grid">
-            <img src="photo1.jpeg" alt="Our memory 1">
-            <img src="photo2.jpeg" alt="Our memory 2">
-            <img src="photo3.jpeg" alt="Our memory 3">
-            <img src="photo4.jpeg" alt="Our memory 4">
+            <div class="photo-card">
+                <img src="photo1.jpeg" alt="Our memory 1">
+                <p>My favourite memory ❤️</p>
+            </div>
+            <div class="photo-card">
+                <img src="photo2.jpeg" alt="Our memory 2">
+                <p>Just you and me ❤️</p>
+            </div>
+            <div class="photo-card">
+                <img src="photo3.jpeg" alt="Our memory 3">
+                <p>My happiness ❤️</p>
+            </div>
+            <div class="photo-card">
+                <img src="photo4.jpeg" alt="Our memory 4">
+                <p>Forever us ❤️</p>
+            </div>
         </div>
     </section>
 
-    <!-- Love Letter -->
     <section id="letter">
-        <h1>A LETTER FOR YOU ❤️</h1>
-
+        <h2>A LETTER FOR YOU 💌</h2>
         <div class="letter-box">
-            <p>Happy Birthday, Nanna! ❤️</p>
+            <h3>Happy Birthday, Nanna! ❤️</h3>
 
-            <p>
-                My world, always be happy. No matter what happens,
-                I will always be with you. No matter how hard the
-                situation gets, we will live happily together.
-            </p>
+            <p>My world, always be happy. No matter what happens, I will always be with you. No matter how hard the situation gets, we will live happily together.</p>
 
-            <p>
-                Along with our small-small fights every day,
-                never think that I will leave you. I will always
-                be with you to irritate you! 😂❤️
-            </p>
+            <p>Along with our small-small fights every day, never think that I will leave you. I will always be with you to irritate you! 😂❤️</p>
 
-            <p>
-                My Bangaram, naa buji konda, naa chika bonda!
-                Always love you, naa bangarame.
-            </p>
+            <p>My Bangaram, naa buji konda, naa chika bonda! Always love you, naa bangarame.</p>
 
             <p>Chavu daaka nethone vunta. ❤️</p>
 
-            <p>
-                Once again, many many many more happy returns
-                of the day, Bijilu! ❤️
-            </p>
+            <p>Once again, many many many more happy returns of the day, Bijilu! ❤️</p>
 
-            <h2>Forever yours ❤️</h2>
+            <h3>With all my love,</h3>
+            <h3>Your person ❤️</h3>
         </div>
     </section>
 
-    <!-- Memories -->
     <section id="memories">
-        <h1>OUR BEAUTIFUL MEMORIES ❤️</h1>
-        <p>Click each memory to open a little message.</p>
+        <h2>OUR SPECIAL MEMORIES ✨</h2>
+        <p class="subtitle">Click each memory to open a little message.</p>
 
         <div class="memory-grid">
-
             <div class="memory-card" onclick="toggleMemory('beginning')">
-                <h2>Our Beginning ❤️</h2>
+                <h3>❤️ Our Beginning</h3>
                 <p>Click to open</p>
                 <div class="memory-message" id="beginning">
                     <h3>August 31 ❤️</h3>
-                    <p>
-                        The beginning of our beautiful story.
-                        One date, so many memories, and a special
-                        person who became my whole world.
-                    </p>
+                    <p>The beginning of our beautiful story. A date that will always be special to me.</p>
                 </div>
             </div>
 
             <div class="memory-card" onclick="toggleMemory('moments')">
-                <h2>Favourite Moments 💕</h2>
+                <h3>💕 Favourite Moments</h3>
                 <p>Click to open</p>
                 <div class="memory-message" id="moments">
                     <h3>Our Little Memories ❤️</h3>
-                    <p>
-                        Every laugh, every call, every little fight
-                        and every moment with you is special to me.
-                        I want a million more memories with you.
-                    </p>
+                    <p>Every laugh, every silly fight, every little moment with you is my favourite.</p>
                 </div>
             </div>
 
             <div class="memory-card" onclick="toggleMemory('forever')">
-                <h2>Forever Together 💍</h2>
+                <h3>💍 Forever Together</h3>
                 <p>Click to open</p>
                 <div class="memory-message" id="forever">
                     <h3>My Forever Promise ❤️</h3>
-                    <p>
-                        Whatever life brings, I want to face it
-                        with you. I choose you today, tomorrow
-                        and always.
-                    </p>
+                    <p>Whatever life brings, I want to face it with you. I choose you, always.</p>
                 </div>
             </div>
-
         </div>
     </section>
 
-    <!-- Birthday Cake -->
     <section id="cake">
-        <h1>A CAKE JUST FOR YOU 🎂</h1>
-        <p>Make a wish, Nanna!</p>
-
+        <h2>A CAKE JUST FOR YOU 🎂</h2>
         <div class="cake">🎂</div>
-
+        <p>Make a birthday wish, Nanna!</p>
         <button onclick="blowCandles()">Blow the Candles ❤️</button>
-
-        <h2 id="wish-message"></h2>
+        <h3 id="wish-message"></h3>
     </section>
 
-    <!-- Surprise -->
     <section id="surprise">
-        <h1>ONE LAST SURPRISE ❤️</h1>
-        <p>There is something I want you to know...</p>
-
+        <h2>ONE LAST SURPRISE ❤️</h2>
+        <p>There is something special waiting for you...</p>
         <button onclick="showSurprise()">Open Your Surprise ❤️</button>
-
         <div id="secret-message">
-            <h2>Happy Birthday, Nanna! ❤️</h2>
-            <p>
-                You are my favourite person, my happiness
-                and my forever.
-            </p>
-            <p>
-                No matter what happens, I will always be with you.
-                I love you so much, Nanna! ❤️
-            </p>
-            <h2>LOVE YOU FOREVER! 💋</h2>
+            <h2>I LOVE YOU NANNA! ❤️</h2>
+            <p>You are my favourite person, my happiness and my forever.</p>
+            <p>Happy Birthday, my Bangaram! ❤️</p>
         </div>
     </section>
 
     <footer>
-        Made with endless love, only for you, Nanna ❤️
+        Made with endless love, just for you ❤️
+        <p>Forever yours. ❤️</p>
     </footer>
 
     <script src="script.js"></script>
